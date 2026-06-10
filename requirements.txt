@@ -1,0 +1,9 @@
+# Flow | Whisper - dependencies
+PyQt6>=6.6           # UI + system tray
+keyboard>=0.13.5     # global hotkeys (works while hidden in tray)
+psutil>=5.9          # process control (Terminator - Phase 2)
+
+# Added in later phases:
+# pywin32>=306        # window control + soft-close (WM_CLOSE), suspend/resume
+# pynput>=1.7         # scroll + keystroke simulation for the Chrome loop
+# pyinstaller>=6.0    # packaging to a single .exe

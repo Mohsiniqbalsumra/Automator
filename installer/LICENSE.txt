@@ -1,0 +1,101 @@
+AUTOMATOR — END USER LICENCE AGREEMENT
+=======================================
+
+By installing or using Automator ("the Software"), you agree to the terms
+below.  If you do not agree, click "I do not accept" and exit the installer.
+
+
+1. WHAT THE SOFTWARE DOES
+
+   Automator is a Windows utility that automates actions on your own
+   computer when triggered by keyboard shortcuts:
+
+     * Terminator       - auto-close one or more programs on a timer,
+                          with an optional after-action: shut down,
+                          restart, sleep, or log off.
+     * Go With Loop     - drive any single program (or rotate across
+                          several) with timed scrolls and tab cycling.
+     * Learning         - record your real input rhythm.
+     * Humanizer        - replay your learned rhythm in the loop.
+     * Helper (AI)      - offline chat helper that answers questions
+                          about every feature.
+
+   The Software runs silently in the system tray.  Additional features
+   include after-actions, customisable notifications, an installed-program
+   picker, a Windows-style flip time picker, and a hotkey recorder.
+
+
+2. LICENCE
+
+   You are granted a personal, non-exclusive, non-transferable licence to
+   use the Software on computers you own or control.  You may not resell,
+   sublicense, or redistribute the Software without written permission
+   from the author.
+
+
+3. ACCEPTABLE USE
+
+   You agree to use the Software only on systems and programs you are
+   authorised to control, and in compliance with all applicable laws and
+   the terms of any third-party software or website you interact with
+   (including Google Chrome).  You are solely responsible for how you
+   use the automation features.
+
+
+4. YOUR RESPONSIBILITY & DATA LOSS
+
+   The Terminator feature can force-close programs, which MAY CAUSE
+   UNSAVED WORK TO BE LOST.  The after-action options (shutdown, restart,
+   sleep, log off) will immediately act on your entire system when the
+   Terminator cycle completes.  You choose the targets, timers, and
+   after-action; you are responsible for the consequences.  Always save
+   your work before arming the Terminator.  Built-in safeguards skip
+   critical system processes and anything in your protected list, but no
+   safeguard is guaranteed.
+
+
+5. NO WARRANTY
+
+   THE SOFTWARE IS PROVIDED "AS IS" WITHOUT WARRANTY OF ANY KIND, EXPRESS
+   OR IMPLIED, INCLUDING MERCHANTABILITY, FITNESS FOR A PARTICULAR
+   PURPOSE, AND NON-INFRINGEMENT.  THE AUTHOR DOES NOT WARRANT THAT THE
+   SOFTWARE WILL BE ERROR-FREE OR UNINTERRUPTED.
+
+
+6. LIMITATION OF LIABILITY
+
+   TO THE MAXIMUM EXTENT PERMITTED BY LAW, THE AUTHOR SHALL NOT BE LIABLE
+   FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR PUNITIVE
+   DAMAGES, OR ANY LOSS OF DATA, PROFITS, OR BUSINESS, ARISING FROM YOUR
+   USE OF (OR INABILITY TO USE) THE SOFTWARE.
+
+
+7. PRIVACY & DATA
+
+   The Software runs entirely on your computer.  Your settings and
+   learned data are stored locally in %APPDATA%\Automator.  The Software
+   does NOT collect, transmit, or sell your personal data.
+
+
+8. THIRD-PARTY SOFTWARE
+
+   Browser automation targets Google Chrome and any other application of
+   your choice.  This Software is not affiliated with, endorsed by, or
+   sponsored by Google or any other third party.
+
+
+9. UPDATES & CHANGES
+
+   The Software may offer updates from time to time.  These Terms may be
+   revised; continued use after a change constitutes acceptance of the
+   revised Terms.
+
+
+10. TERMINATION
+
+    You may stop using and uninstall the Software at any time.  This
+    licence terminates automatically if you breach these Terms.
+
+
+By clicking "I accept the agreement" you confirm that you have read,
+understood, and agree to all of the above terms.
